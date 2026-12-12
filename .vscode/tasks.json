@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./android/app/src/main/kotlin/com/cashflowIQ/app/public/fonts/fa-solid-700.ttf"],
+      "args": ["./lib/features/auth/forgot_password/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
